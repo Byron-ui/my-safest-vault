@@ -14,7 +14,7 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "SecureVault — Store your important documents safely",
+  title: "My safest vault",
   description:
     "SecureVault is your private, encrypted home for passports, IDs, certificates, photos and every document that matters. Sign up free and access your files anywhere.",
 };
