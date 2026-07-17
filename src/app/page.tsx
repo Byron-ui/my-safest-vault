@@ -1,7 +1,17 @@
 import Link from "next/link";
 import { getSession } from "@/lib/auth";
+import { siteConfig } from "@/lib/site";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: siteConfig.name,
+  alternateName: "My safest vault",
+  url: siteConfig.url,
+  description: siteConfig.description,
+};
 
 const features = [
   {
@@ -88,6 +98,10 @@ export default async function Home() {
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <SiteHeader authed={authed} />
 
       {/* Hero */}

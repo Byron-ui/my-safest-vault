@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import { siteConfig } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = localFont({
@@ -14,9 +15,50 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "My safest vault",
-  description:
-    "SecureVault is your private, encrypted home for passports, IDs, certificates, photos and every document that matters. Sign up free and access your files anywhere.",
+  metadataBase: new URL(siteConfig.url),
+  title: {
+    default: siteConfig.title,
+    template: `%s · ${siteConfig.name}`,
+  },
+  description: siteConfig.description,
+  applicationName: siteConfig.name,
+  keywords: [
+    "My safest vault",
+    "secure document storage",
+    "store passports online",
+    "store ID documents",
+    "store certificates",
+    "encrypted file storage",
+    "private document vault",
+    "store important documents",
+  ],
+  authors: [{ name: siteConfig.name }],
+  creator: siteConfig.name,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    url: siteConfig.url,
+    siteName: siteConfig.name,
+    title: siteConfig.title,
+    description: siteConfig.description,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteConfig.title,
+    description: siteConfig.description,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
 
 export default function RootLayout({
