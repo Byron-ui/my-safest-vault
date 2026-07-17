@@ -22,7 +22,7 @@ export function Logo({ className = "" }: { className?: string }) {
           <path d="M9 12l2 2 4-4" />
         </svg>
       </span>
-      <span className="text-lg tracking-tight text-slate-900">SecureVault</span>
+      <span className="text-lg tracking-tight text-slate-900">My Safest Vault</span>
     </Link>
   );
 }

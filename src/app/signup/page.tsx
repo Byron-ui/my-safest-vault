@@ -4,7 +4,7 @@ import { Logo } from "@/components/logo";
 import { AuthForm } from "@/components/auth-form";
 
 export const metadata: Metadata = {
-  title: "Create your account — SecureVault",
+  title: "Create your account — My Safest Vault",
 };
 
 export default function SignupPage() {

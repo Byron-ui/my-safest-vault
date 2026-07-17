@@ -66,7 +66,7 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="mt-10 border-t border-slate-100 pt-6 text-sm text-slate-400">
-          © {new Date().getFullYear()} SecureVault. Built as a demo project. Do
+          © {new Date().getFullYear()} My Safest Vault. Built as a demo project. Do
           not store real sensitive documents in this demo instance.
         </div>
       </div>

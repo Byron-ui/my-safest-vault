@@ -7,7 +7,7 @@ import { ProfileForm } from "@/components/settings/profile-form";
 import { PasswordForm } from "@/components/settings/password-form";
 
 export const metadata: Metadata = {
-  title: "Settings — SecureVault",
+  title: "Settings — My Safest Vault",
 };
 
 export default async function SettingsPage() {

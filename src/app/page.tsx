@@ -75,7 +75,7 @@ const steps = [
 
 const faqs = [
   {
-    q: "Is SecureVault free?",
+    q: "Is My Safest Vault free?",
     a: "Yes. Creating an account and storing your documents in this app is completely free.",
   },
   {
@@ -116,7 +116,7 @@ export default async function Home() {
               Store every important document in one secure place
             </h1>
             <p className="mt-6 max-w-xl text-lg text-slate-600">
-              SecureVault gives everyone a private, organised home for
+              My Safest Vault gives everyone a private, organised home for
               passports, IDs, certificates, photos and more. Sign up free and
               access your files from anywhere, anytime.
             </p>
@@ -272,7 +272,7 @@ export default async function Home() {
               Built to keep your documents private
             </h2>
             <p className="mt-4 text-lg text-slate-300">
-              Your files belong to you and only you. SecureVault is designed
+              Your files belong to you and only you. My Safest Vault is designed
               around privacy from the ground up.
             </p>
             <ul className="mt-8 space-y-4">
@@ -376,7 +376,7 @@ export default async function Home() {
             Your documents deserve a safe home
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-lg text-indigo-100">
-            Join SecureVault today and keep everything that matters protected and
+            Join My Safest Vault today and keep everything that matters protected and
             within reach.
           </p>
           <Link

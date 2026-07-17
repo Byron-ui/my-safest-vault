@@ -5,7 +5,7 @@ import { DashboardHeader } from "@/components/dashboard/dashboard-header";
 import { DashboardClient } from "@/components/dashboard/dashboard-client";
 
 export const metadata: Metadata = {
-  title: "Dashboard — SecureVault",
+  title: "Dashboard — My Safest Vault",
 };
 
 export default async function DashboardPage() {

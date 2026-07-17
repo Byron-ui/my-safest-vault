@@ -4,7 +4,7 @@ import { Logo } from "@/components/logo";
 import { AuthForm } from "@/components/auth-form";
 
 export const metadata: Metadata = {
-  title: "Sign in — SecureVault",
+  title: "Sign in — My Safest Vault",
 };
 
 export default function LoginPage() {
@@ -23,7 +23,7 @@ export default function LoginPage() {
             <AuthForm mode="login" />
           </div>
           <p className="mt-6 text-center text-sm text-slate-600">
-            New to SecureVault?{" "}
+            New to My Safest Vault?{" "}
             <Link
               href="/signup"
               className="font-semibold text-indigo-600 hover:text-indigo-700"
@@ -39,7 +39,7 @@ export default function LoginPage() {
             Your documents, safe and always within reach.
           </h2>
           <p className="mt-6 text-indigo-100">
-            SecureVault keeps your passports, IDs, certificates and photos
+            My Safest Vault keeps your passports, IDs, certificates and photos
             protected and organised — accessible whenever you need them.
           </p>
         </div>
